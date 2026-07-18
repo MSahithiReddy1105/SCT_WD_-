@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dusk Coffee House — Single Origin, Always Seasonal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,400;9..144,0,600;9..144,1,400&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark">
+      <span class="nav-mark-dot"></span>
+      Dusk Coffee House
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#story"     data-label="01">Our Story</a></li>
+      <li><a href="#origins"   data-label="02">Origins</a></li>
+      <li><a href="#brews"     data-label="03">Brew Methods</a></li>
+      <li><a href="#menu"      data-label="04">Menu</a></li>
+      <li><a href="#beans"     data-label="05">Beans</a></li>
+      <li><a href="#visit"     data-label="06">Visit</a></li>
+      <li><a href="#order" class="nav-cta" data-label="07">Order</a></li>
+    </ul>
+  </div>
+  <div class="nav-progress" id="navProgress"></div>
+</nav>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-grain"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Single origin · Always seasonal · Never in a hurry</p>
+      <h1 class="hero-title">
+        Coffee worth<br>
+        <span class="hero-title-accent">slowing down for.</span>
+      </h1>
+      <p class="hero-sub">
+        Dusk is a neighbourhood coffee house rooted in the belief that great coffee starts long before the cup.
+        We source directly, roast weekly, and brew every order by hand — no shortcuts, no shortcuts menu.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">See our menu</a>
+        <a href="#story" class="btn btn-ghost">Our story</a>
+      </div>
+    </div>
+    <div class="hero-curve" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C360,128 1080,0 1440,64 L1440,120 L0,120 Z"></path></svg>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <section class="strip">
+    <div class="strip-track">
+      <span>DIRECT TRADE</span><span>✦</span>
+      <span>HAND ROASTED</span><span>✦</span>
+      <span>SEASONAL MENU</span><span>✦</span>
+      <span>SINGLE ORIGIN</span><span>✦</span>
+      <span>BREWED TO ORDER</span><span>✦</span>
+      <span>DIRECT TRADE</span><span>✦</span>
+      <span>HAND ROASTED</span><span>✦</span>
+      <span>SEASONAL MENU</span><span>✦</span>
+      <span>SINGLE ORIGIN</span><span>✦</span>
+      <span>BREWED TO ORDER</span><span>✦</span>
+    </div>
+  </section>
+
+  <!-- ===== OUR STORY ===== -->
+  <section id="story" class="section story">
+    <div class="story-layout">
+      <div class="story-text">
+        <p class="eyebrow">How we started</p>
+        <h2>Started at a kitchen table. Still feels like one.</h2>
+        <p>Dusk began in 2018 when founder Priya Menon grew tired of choosing between coffee that tasted good and coffee she could feel good about. She spent two years visiting farms in Colombia, Kenya, and Indonesia before pulling the first espresso at our original counter on Millbrook Lane.</p>
+        <p>Today we work with nine farming families across five countries — each of them paid above market rate, each of them invited to visit us at the house. We believe the relationship between a roaster and a farm should be long enough that both sides remember each other's names.</p>
+      </div>
+      <div class="story-stats">
+        <div class="stat">
+          <span class="stat-num">9</span>
+          <span class="stat-label">Farm partners</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Countries sourced from</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">2018</span>
+          <span class="stat-label">Year we opened</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Direct trade</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORIGINS ===== -->
+  <section id="origins" class="section origins">
+    <div class="section-head">
+      <p class="eyebrow">Where the coffee comes from</p>
+      <h2>Every origin chosen for a reason, not a price list.</h2>
+    </div>
+    <div class="origin-grid">
+      <article class="origin-card">
+        <h3>Nyeri, Kenya</h3>
+        <p>SL28 and Ruiru 11 varietals from smallholder farms on the slopes of Mount Kenya, washed at the Gakuyuni station and dried on raised beds for 21 days.</p>
+        <span class="origin-tag">Blackcurrant · Tomato · Bright acidity</span>
+      </article>
+      <article class="origin-card">
+        <h3>Nariño, Colombia</h3>
+        <p>High-altitude Caturra grown at 2,100m in volcanic soil. Fermented for 48 hours before drying on patios under partial shade.</p>
+        <span class="origin-tag">Red apple · Caramel · Floral</span>
+      </article>
+      <article class="origin-card">
+        <h3>Flores, Indonesia</h3>
+        <p>Honey-processed Flores Bajawa from a collective of twelve farmers — a richer, fruitier alternative to Sumatran wet-hull processing.</p>
+        <span class="origin-tag">Dark plum · Brown sugar · Cocoa</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== BREW METHODS ===== -->
+  <section id="brews" class="section brews">
+    <div class="section-head">
+      <p class="eyebrow">How we brew</p>
+      <h2>The method changes the coffee as much as the bean does.</h2>
+    </div>
+    <div class="brew-grid">
+      <article class="brew-card">
+        <span class="brew-icon">◎</span>
+        <h3>Espresso</h3>
+        <p>Nine bars of pressure, 27 seconds, 20g in / 40g out. We dial in fresh every morning and again after every grinder temperature shift.</p>
+      </article>
+      <article class="brew-card">
+        <span class="brew-icon">▽</span>
+        <h3>Filter — V60</h3>
+        <p>Our preferred method for light roasts. A four-minute brew that highlights acidity and delicate aromatics you'd miss through milk.</p>
+      </article>
+      <article class="brew-card">
+        <span class="brew-icon">⬡</span>
+        <h3>Cold Brew</h3>
+        <p>Coarse-ground, steeped at 4°C for 18 hours. Bottled in house and served over a single large ice cube. No dilution, no sweetener.</p>
+      </article>
+      <article class="brew-card">
+        <span class="brew-icon">◈</span>
+        <h3>Aeropress</h3>
+        <p>A forgiving method that produces a clean, full-bodied cup. We use it on the bar for coffees that benefit from a shorter contact time.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== SEASONAL MENU ===== -->
+  <section id="menu" class="section seasonal">
+    <div class="section-head">
+      <p class="eyebrow">Seasonal menu</p>
+      <h2>The menu changes when the coffee does. Not before.</h2>
+    </div>
+    <div class="menu-layout">
+      <div class="menu-col">
+        <h3 class="menu-category">Espresso Bar</h3>
+        <ul class="menu-list">
+          <li><span>Espresso</span><span>£3.2</span></li>
+          <li><span>Cortado</span><span>£3.8</span></li>
+          <li><span>Flat White</span><span>£4.2</span></li>
+          <li><span>Oat Cappuccino</span><span>£4.5</span></li>
+          <li><span>Long Black</span><span>£3.5</span></li>
+          <li><span>Dusk Latte</span><span>£4.8</span></li>
+        </ul>
+        <p class="menu-note">All espresso drinks available with oat, almond, or soy at no extra charge.</p>
+      </div>
+      <div class="menu-col">
+        <h3 class="menu-category">Filter & Cold</h3>
+        <ul class="menu-list">
+          <li><span>V60 — Nyeri Kenya</span><span>£5.0</span></li>
+          <li><span>V60 — Nariño Colombia</span><span>£4.8</span></li>
+          <li><span>Cold Brew (330ml)</span><span>£5.5</span></li>
+          <li><span>Cold Brew Float</span><span>£6.2</span></li>
+          <li><span>Batch Filter</span><span>£3.0</span></li>
+        </ul>
+        <p class="menu-note">Filter coffees change when the current bag runs out. No rotating schedule — just what's best right now.</p>
+      </div>
+      <div class="menu-col">
+        <h3 class="menu-category">Food</h3>
+        <ul class="menu-list">
+          <li><span>Banana & Cardamom Loaf</span><span>£3.8</span></li>
+          <li><span>Dark Chocolate Brownie</span><span>£3.5</span></li>
+          <li><span>Toasted Sourdough & Butter</span><span>£4.0</span></li>
+          <li><span>Seasonal Tart (ask us)</span><span>£4.5</span></li>
+          <li><span>Granola & Coconut Yoghurt</span><span>£5.2</span></li>
+        </ul>
+        <p class="menu-note">Baked fresh each morning by Croft Bakery, two streets down.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BEANS TO BUY ===== -->
+  <section id="beans" class="section beans">
+    <div class="section-head">
+      <p class="eyebrow">Buy beans</p>
+      <h2>Roasted this week. At your door by Thursday.</h2>
+    </div>
+    <div class="bean-grid">
+      <article class="bean-card">
+        <div class="bean-swatch swatch-1"></div>
+        <h3>Gakuyuni AA</h3>
+        <p class="bean-origin">Nyeri, Kenya — Washed</p>
+        <p class="bean-notes">Blackcurrant, tomato leaf, jasmine finish</p>
+        <p class="bean-roast">Light roast · Best as filter</p>
+        <span class="bean-price">£16 / 250g</span>
+      </article>
+      <article class="bean-card">
+        <div class="bean-swatch swatch-2"></div>
+        <h3>El Paraíso</h3>
+        <p class="bean-origin">Nariño, Colombia — Natural</p>
+        <p class="bean-notes">Red apple, caramel, dried apricot</p>
+        <p class="bean-roast">Medium roast · Espresso or V60</p>
+        <span class="bean-price">£14 / 250g</span>
+      </article>
+      <article class="bean-card">
+        <div class="bean-swatch swatch-3"></div>
+        <h3>Flores Bajawa</h3>
+        <p class="bean-origin">Flores, Indonesia — Honey</p>
+        <p class="bean-notes">Dark plum, brown sugar, cocoa</p>
+        <p class="bean-roast">Medium-dark · Espresso or cold brew</p>
+        <span class="bean-price">£15 / 250g</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section quotes">
+    <div class="section-head">
+      <p class="eyebrow">What people say</p>
+      <h2>We let the regulars speak.</h2>
+    </div>
+    <div class="quote-grid">
+      <blockquote class="quote-card">
+        <p>"The V60 here ruined filter coffee everywhere else for me. I mean that as the highest possible compliment."</p>
+        <cite>— Amara T., regular since 2019</cite>
+      </blockquote>
+      <blockquote class="quote-card">
+        <p>"Finally a coffee shop that doesn't make me feel guilty for asking too many questions about the bean. They love it."</p>
+        <cite>— James K., freelance architect</cite>
+      </blockquote>
+      <blockquote class="quote-card">
+        <p>"I come for the cold brew, stay for the brownie, and leave having spent way too much on bags of beans. Zero regrets."</p>
+        <cite>— Sophie L., loyal customer</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ===== VISIT ===== -->
+  <section id="visit" class="section visit">
+    <div class="visit-card">
+      <div class="visit-text">
+        <p class="eyebrow">Find us</p>
+        <h2>Come in, pull up a stool.</h2>
+        <p>We're at 34 Millbrook Lane — a five minute walk from the central tram stop. No reservations, no loyalty cards, no upselling. Just good coffee and a quiet corner if you need one.</p>
+        <ul class="visit-hours">
+          <li><span>Monday – Friday</span><span>7am – 5pm</span></li>
+          <li><span>Saturday</span><span>8am – 6pm</span></li>
+          <li><span>Sunday</span><span>9am – 3pm</span></li>
+        </ul>
+        <p class="visit-note">Dog-friendly. Laptop-friendly before noon. Noticeably quiet after 2pm on weekdays.</p>
+      </div>
+      <div class="visit-map" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section id="order" class="section cta-section">
+    <h2>Order before Wednesday, get it roasted fresh.</h2>
+    <p>We roast on Thursdays. Order by Wednesday midnight and your beans go straight from the drum to the bag to your door — no sitting in a warehouse.</p>
+    <form class="signup" id="signupForm">
+      <input type="email" placeholder="you@example.com" required aria-label="Email address">
+      <button type="submit" class="btn btn-primary">Get on the list</button>
+    </form>
+    <p class="signup-note" id="signupNote" aria-live="polite"></p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="footer-brand">Dusk Coffee House</p>
+    <p class="footer-tagline">34 Millbrook Lane · Mon–Fri 7am–5pm · Sat–Sun 8am–6pm</p>
+    <p class="footer-copy">&copy; <span id="year"></span> Dusk Coffee House. Brewed slowly, on purpose.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
